@@ -27,7 +27,8 @@ and keep them from coming back.
 | :-- | :-- | :-- |
 | [**PlanToSplat**](https://github.com/ParthibanSridharan/PlanToSplat) | Walkable 3D property tours from ordinary photos, rendered in the browser with 3D Gaussian Splatting and WebGPU. Includes a photo-quality inspector (blur, exposure, overlap). | Next.js, React, Three.js, TypeScript |
 | [**Darshio**](https://github.com/ParthibanSridharan/Darshio) | Temple discovery and trip-planning app, starting with Tamil Nadu. Spec-first: requirements, test plan and decision log live next to the code. | TypeScript, Fastify, Drizzle, PostgreSQL, Expo |
-| [**AppiumScript**](https://github.com/ParthibanSridharan/AppiumScript) | Android UI automation framework: Page Object Model, TestNG suites, HTML reports. | Java, Appium, TestNG, ExtentReports |
+
+My Android test automation framework (Java, Appium, TestNG) is being cleaned up and will be republished here.
 
 ## Skills
 
